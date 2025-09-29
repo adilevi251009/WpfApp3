@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="israelGlag.png" />
+    <None Remove="mahlif.png" />
+    <None Remove="USAflag.png" />
+    <None Remove="zirCesef2.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="israelGlag.png" />
+    <Resource Include="mahlif.png" />
+    <Resource Include="USAflag.png" />
+    <Resource Include="zirCesef2.png" />
+  </ItemGroup>
+
+</Project>
